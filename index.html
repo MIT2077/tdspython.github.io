@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тимофей - Python разработчик</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f1e8;
+            color: #1a1a1a;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #2d5a4b;
+            font-size: 2.5rem;
+        }
+        .tag {
+            color: #c8a97e;
+            font-size: 1.2rem;
+        }
+        .skills {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: left;
+        }
+        .skill {
+            margin: 10px 0;
+        }
+        .skill-bar {
+            height: 8px;
+            background: #e0e0e0;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .skill-fill {
+            height: 100%;
+            background: #2d5a4b;
+            width: 0%;
+            transition: width 1s;
+        }
+        .contact {
+            margin: 30px 0;
+        }
+        .contact a {
+            color: #2d5a4b;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .btn {
+            background: #2d5a4b;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            border: none;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+        .btn:hover {
+            background: #c8a97e;
+        }
+        footer {
+            margin-top: 40px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Тимофей Дмитрий Сергеевич</h1>
+    <p class="tag">Python-разработчик | Full-Cycle проекты</p>
+
+    <div class="skills">
+        <h3 style="color:#2d5a4b;">Навыки</h3>
+        <div class="skill">
+            <span>Python 3</span>
+            <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+        </div>
+        <div class="skill">
+            <span>FastAPI / Flask</span>
+            <div class="skill-bar"><div class="skill-fill" style="width:75%"></div></div>
+        </div>
+        <div class="skill">
+            <span>SQL (PostgreSQL, SQLite)</span>
+            <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+        </div>
+        <div class="skill">
+            <span>Selenium / BeautifulSoup</span>
+            <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+        </div>
+    </div>
+
+    <div class="contact">
+        <p>📱 +7 (999) 999-99-99</p>
+        <p>📧 timofey@example.com</p>
+        <p>📱 Telegram: @timofey_dev</p>
+        <a href="https://github.com/MIT2077">GitHub</a>
+    </div>
+
+    <button class="btn" onclick="alert('Спасибо за интерес! Свяжитесь со мной по контактам выше.')">Связаться</button>
+
+    <footer>
+        <p>© 2026 | Резюме обновлено: май 2026</p>
+    </footer>
+
+</body>
+</html>
